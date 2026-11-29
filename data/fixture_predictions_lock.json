@@ -5451,7 +5451,13 @@
         "p": 0.0704260005442684
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 2,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-11-28_Leeds_Coventry": {
     "match_number": 117,
@@ -5493,7 +5499,13 @@
         "p": 0.07893779953781556
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 3,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-11-28_Man Utd_Brentford": {
     "match_number": 118,
@@ -5535,7 +5547,13 @@
         "p": 0.06893402462738653
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 4,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-11-28_Nott'm Forest_Chelsea": {
     "match_number": 119,
