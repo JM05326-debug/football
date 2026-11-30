@@ -17901,7 +17901,13 @@
         "p": 0.05409911480008886
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-11-29_Brighton_Newcastle": {
     "match_number": 112,
@@ -17943,7 +17949,13 @@
         "p": 0.08813869733809357
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 1,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-11-29_Crystal Palace_Hull": {
     "match_number": 113,
@@ -17985,7 +17997,13 @@
         "p": 0.08309391719554253
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 3,
+      "result": "A",
+      "predicted_result": "A",
+      "correct": true
+    }
   },
   "2026-11-29_Fulham_Bournemouth": {
     "match_number": 115,
@@ -18027,7 +18045,13 @@
         "p": 0.08163570317921386
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 2,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-11-29_Sunderland_Spurs": {
     "match_number": 120,
@@ -18069,7 +18093,13 @@
         "p": 0.08478247830901434
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 2,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-11-29_Arsenal_Man City": {
     "match_number": 111,
@@ -18111,7 +18141,13 @@
         "p": 0.08773275051839796
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 2,
+      "result": "D",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-01_Coventry_Ipswich": {
     "match_number": 125,
