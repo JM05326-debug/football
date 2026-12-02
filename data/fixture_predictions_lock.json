@@ -18189,7 +18189,13 @@
         "p": 0.06259402755100166
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-03_Spurs_Fulham": {
     "match_number": 130,
