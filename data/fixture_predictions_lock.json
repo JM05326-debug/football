@@ -18285,7 +18285,13 @@
         "p": 0.08033750433316929
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-12-06_Everton_Fulham": {
     "match_number": 135,
