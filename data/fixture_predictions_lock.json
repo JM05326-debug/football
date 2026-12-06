@@ -6147,7 +6147,13 @@
         "p": 0.08792619193143426
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 2,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-05_Aston Villa_Crystal Palace": {
     "match_number": 132,
@@ -6189,7 +6195,13 @@
         "p": 0.0643816259780239
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 3,
+      "away_goals": 3,
+      "result": "D",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-05_Brentford_Man City": {
     "match_number": 133,
@@ -6231,7 +6243,13 @@
         "p": 0.07004130348035126
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-12-05_Chelsea_Liverpool": {
     "match_number": 134,
@@ -6273,7 +6291,13 @@
         "p": 0.05723985844347228
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 3,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-12-05_Everton_Fulham": {
     "match_number": 135,
@@ -6357,7 +6381,13 @@
         "p": 0.06630294230095236
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 1,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-05_Man Utd_Coventry": {
     "match_number": 137,
@@ -6399,7 +6429,13 @@
         "p": 0.06475013391652042
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 3,
+      "away_goals": 1,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-05_Newcastle_Sunderland": {
     "match_number": 138,
@@ -6483,7 +6519,13 @@
         "p": 0.082385769096477
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 0,
+      "result": "D",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-05_Spurs_Arsenal": {
     "match_number": 140,
