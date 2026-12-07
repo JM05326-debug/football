@@ -18375,7 +18375,13 @@
         "p": 0.084982465238957
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 2,
+      "result": "D",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-06_Newcastle_Sunderland": {
     "match_number": 138,
@@ -18417,7 +18423,13 @@
         "p": 0.06195037129066958
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 1,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-06_Spurs_Arsenal": {
     "match_number": 140,
@@ -18459,7 +18471,13 @@
         "p": 0.08071737416423282
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-12-13_Arsenal_Bournemouth": {
     "match_number": 141,
