@@ -18783,7 +18783,13 @@
         "p": 0.06811544238544688
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-20_Brighton_Ipswich": {
     "match_number": 154,
