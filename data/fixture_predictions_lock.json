@@ -7053,7 +7053,13 @@
         "p": 0.08792619193143426
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-19_Arsenal_Man Utd": {
     "match_number": 152,
@@ -7137,7 +7143,13 @@
         "p": 0.07795248258007906
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 4,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-19_Brighton_Ipswich": {
     "match_number": 154,
@@ -7263,7 +7275,13 @@
         "p": 0.09115935586615055
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 3,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-19_Liverpool_Spurs": {
     "match_number": 157,
@@ -7305,7 +7323,13 @@
         "p": 0.06132408993433628
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 1,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-19_Man City_Hull": {
     "match_number": 158,
@@ -7347,7 +7371,13 @@
         "p": 0.07653993215744231
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 1,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-19_Nott'm Forest_Everton": {
     "match_number": 159,
