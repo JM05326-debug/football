@@ -18861,7 +18861,13 @@
         "p": 0.06255355299047807
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 4,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-20_Sunderland_Crystal Palace": {
     "match_number": 160,
@@ -18903,7 +18909,13 @@
         "p": 0.08528657576474691
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 2,
+      "result": "D",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-20_Arsenal_Man Utd": {
     "match_number": 152,
@@ -18945,7 +18957,13 @@
         "p": 0.08667691091977595
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 3,
+      "away_goals": 2,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-21_Chelsea_Aston Villa": {
     "match_number": 155,
@@ -18987,7 +19005,13 @@
         "p": 0.06736720676488793
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 2,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-20_Nott'm Forest_Everton": {
     "match_number": 159,
@@ -19029,7 +19053,13 @@
         "p": 0.08920216923877008
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 1,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2027-01-17_Bournemouth_Ipswich": {
     "match_number": 201,
