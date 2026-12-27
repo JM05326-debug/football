@@ -7503,7 +7503,13 @@
         "p": 0.06564611361215862
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-26_Coventry_Chelsea": {
     "match_number": 162,
@@ -7629,7 +7635,13 @@
         "p": 0.07570517496928982
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 2,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-26_Fulham_Brighton": {
     "match_number": 165,
@@ -7671,7 +7683,13 @@
         "p": 0.08149645759274782
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 4,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-26_Hull_Liverpool": {
     "match_number": 166,
@@ -7713,7 +7731,13 @@
         "p": 0.05351640508888651
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-26_Ipswich_Brentford": {
     "match_number": 167,
@@ -7755,7 +7779,13 @@
         "p": 0.0679568478259027
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 0,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-12-26_Man Utd_Nott'm Forest": {
     "match_number": 168,
@@ -7839,7 +7869,13 @@
         "p": 0.06737088409086084
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 2,
+      "result": "A",
+      "predicted_result": "A",
+      "correct": true
+    }
   },
   "2026-12-26_Spurs_Bournemouth": {
     "match_number": 170,
@@ -7881,7 +7917,13 @@
         "p": 0.06804449696470179
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-12-30_Aston Villa_Liverpool": {
     "match_number": 171,
