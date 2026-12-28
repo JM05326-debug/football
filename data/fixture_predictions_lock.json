@@ -16977,7 +16977,13 @@
         "p": 0.06498305739946432
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 3,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-27_Man Utd_Nott'm Forest": {
     "match_number": 168,
@@ -17019,7 +17025,13 @@
         "p": 0.05800283395380557
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 2,
+      "away_goals": 0,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2026-12-27_Crystal Palace_Arsenal": {
     "match_number": 163,
@@ -17061,7 +17073,13 @@
         "p": 0.09062241025483209
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-12-29_Hull_Leeds": {
     "match_number": 176,
