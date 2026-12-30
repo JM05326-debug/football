@@ -17121,7 +17121,13 @@
         "p": 0.07232266089081787
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 5,
+      "result": "A",
+      "predicted_result": "H",
+      "correct": false
+    }
   },
   "2026-12-29_Spurs_Brighton": {
     "match_number": 180,
@@ -17163,7 +17169,13 @@
         "p": 0.07110102524452025
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2026-12-29_Everton_Man City": {
     "match_number": 174,
@@ -17205,7 +17217,13 @@
         "p": 0.06649428936790082
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 0,
+      "away_goals": 0,
+      "result": "D",
+      "predicted_result": "A",
+      "correct": false
+    }
   },
   "2027-01-01_Leeds_Everton": {
     "match_number": 186,
