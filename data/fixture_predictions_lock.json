@@ -17307,7 +17307,13 @@
         "p": 0.08677719031359073
       }
     ],
-    "actual": null
+    "actual": {
+      "home_goals": 3,
+      "away_goals": 1,
+      "result": "H",
+      "predicted_result": "H",
+      "correct": true
+    }
   },
   "2027-01-03_Chelsea_Newcastle": {
     "match_number": 185,
